@@ -47,6 +47,4 @@ The projects I maintain myself are the RubyLLM and Rails extensions I needed whi
 - [rails_tool_views](https://github.com/yorzi/rails_tool_views) — trusted Rails partials and ViewComponents as persistent, interactive tools, leaving auth with the host app
 - [acts_as_favable](https://github.com/yorzi/acts_as_favable) — polymorphic favorites for Active Record models, published in 2010 and refreshed for current Rails
 
-**Stack:** Rails 5–8 · Hotwire · Solid Queue · Sidekiq · RubyLLM · PostgreSQL · React & TypeScript · Kamal · Docker
-
 Want to talk? Connect with me on [LinkedIn](https://www.linkedin.com/in/yorzi/) or [X](https://x.com/yorzi)!
