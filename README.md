@@ -1,50 +1,42 @@
 ## Hi, I'm Andy 👋
 
-**Senior Rails & AI Product Engineer** · Ruby on Rails since 2008 · remote with US and European teams since 2011 · UTC+8
+**Senior Ruby on Rails & AI Product Engineer** · Rails since 2008 · remote with US & EU teams since 2011 · UTC+8
 
-I build and maintain Rails products and the production AI workflows inside them: structured outputs,
-tool calls, retries, human review, evals and cost control. Real features, not one-off demos.
+I build Rails products and the production AI workflows inside them — structured outputs, tool calls, background jobs, human review, evals and cost control. Real features that keep working, not one-off demos.
 
 ### What I do
 
-- **Senior roles** — open to senior Rails and AI product engineering work
-- **[Rails Maintenance & AI Integration](https://www.wangyaodi.com/rails-maintenance.html)** — support for existing Rails SaaS apps
-- **[VibeCare](https://www.wangyaodi.com/vibecare.html)** — monthly care for AI-built and vibe-coded apps
-- **[Accessibility Reviews & Fixes](https://www.wangyaodi.com/accessibility.html)** — so everyone can finish sign-up, checkout and key forms
+- **[Hire me](https://www.wangyaodi.com/hire-me)** — open to Senior/Staff Rails, AI Product, and Agent Reliability roles (full-time remote or long-term contract)
+- **[AI & Codebase Audits](https://www.wangyaodi.com/ai-audits)** — fixed-scope reliability audits, AI & MCP architecture reviews, and demo-to-production hardening
+- **[Rails Maintenance](https://www.wangyaodi.com/rails-maintenance)** — stabilization sprints and monthly care for Rails and Rails + AI apps
+
+[Key-flow accessibility reviews & fixes](https://www.wangyaodi.com/accessibility) (sign-up, checkout, core forms) are available inside either service or standalone.
 
 ### Open source
 
-Most of my open source work is reliability work in the Ruby AI libraries my own products depend on:
-cancellation and concurrent tools, MCP sessions, provider protocols, attachments, structured output,
-tracing, evals and cost accounting — and making all of it behave inside a real Rails app. I fix these
-upstream instead of patching around them, and write the tests that prove the fix.
+I fix reliability bugs upstream in the Ruby and AI libraries my products depend on, with tests to prove the fix. [Full open-source record →](https://www.wangyaodi.com/oss)
 
-I've worked on / helped maintain a number of open source projects such as:
+**Upstream contributions**
 
-- [RubyLLM](https://github.com/crmne/ruby_llm) — one Ruby API for OpenAI, Anthropic, Gemini and other providers, with Rails persistence built in
-  - Propagating chat cancellation to child fibers and async tasks
-  - Gemini long-decode continuity, native client toolset identity, video attachments
-  - File listings, provider protocol and Rails storage fixes
-- [ActiveAgent](https://github.com/activeagents/activeagent) — a Rails framework for building AI agents
-  - Atomic run claiming, so a duplicate job can't execute a run twice
-  - Evaluation replay and scoring fixes
-  - RubyLLM 2.x support for usage, streaming and protocol options
-- [MCP Ruby SDK](https://github.com/modelcontextprotocol/ruby-sdk) — the official Ruby SDK for Model Context Protocol servers and clients
-  - Session termination and request cancellation ordering
-- [Rails](https://github.com/rails/rails) — Active Record numericality parity and savepoint rollback fixes
-- [React on Rails](https://github.com/shakacode/react_on_rails) — generator and dependency fixes, back when I was putting React into Rails 4 apps
-- [Lewsnetter](https://github.com/bborn/lewsnetter), [Chatwoot](https://github.com/chatwoot/chatwoot),
-  [Sure](https://github.com/we-promise/sure) and a handful of older gems — smaller reliability and MCP permission fixes
+- [RubyLLM](https://github.com/crmne/ruby_llm) — chat cancellation, concurrent tool locking, MCP sessions & OAuth, provider protocols, storage and cost tracking
+- [Lewsnetter](https://github.com/bborn/lewsnetter) — queued-send claim revalidation, delivery & enrollment reliability, MCP tool permissions and agent approvals
+- [ActiveAgent](https://github.com/activeagents/activeagent) — atomic run claiming, replayable MCP evals, scoring gates and RubyLLM 2.x support
+- [MCP Ruby SDK](https://github.com/modelcontextprotocol/ruby-sdk) — session termination and request cancellation ordering
+- Plus upstream fixes in [Rails](https://github.com/rails/rails), [React on Rails](https://github.com/shakacode/react_on_rails), [Chatwoot](https://github.com/chatwoot/chatwoot), [Sure](https://github.com/we-promise/sure) and others
 
-[Every merged pull request, project by project →](https://www.wangyaodi.com/oss.html)
+**Maintained projects**
 
-The projects I maintain myself are the RubyLLM and Rails extensions I needed while shipping AI features:
+- [rails_ai_admin](https://github.com/yorzi/rails_ai_admin) — self-hosted Rails admin engine with policy-checked CRUD, audit trails and an optional RubyLLM assistant
+- [ruby_llm-ag-ui](https://github.com/yorzi/ruby_llm-ag-ui) — AG-UI agent runs over SSE for RubyLLM, with approval interrupts and host-authorized resume
+- [rubyllm-workbench](https://github.com/yorzi/rubyllm-workbench) — local-first Rails app for durable, inspectable RubyLLM runs, tools, evals and media
+- [openui-rails](https://github.com/yorzi/openui-rails) — Rails integration for OpenUI Lang with streaming interfaces and server-owned actions
+- [rails_tool_views](https://github.com/yorzi/rails_tool_views) — trusted Rails partials and ViewComponents as persistent, interactive tools
+- [acts_as_favable](https://github.com/yorzi/acts_as_favable) — polymorphic favorites for Active Record, first published in 2010
 
-- [rails_ai_admin](https://github.com/yorzi/rails_ai_admin) — a self-hosted admin engine for Rails with policy-checked CRUD, audit trails, and an optional RubyLLM assistant that prepares changes for review
-- [ruby_llm-ag-ui](https://github.com/yorzi/ruby_llm-ag-ui) — runs RubyLLM chats as AG-UI agent runs over SSE, with approval interrupts, host-authorized resume, cancellation and reconnects
-- [rubyllm-workbench](https://github.com/yorzi/rubyllm-workbench) — a local-first Rails app that turns RubyLLM calls into durable, inspectable runs: tools with approval, saved agents, retrieval, evals and media
-- [openui-rails](https://github.com/yorzi/openui-rails) — Rails integration for OpenUI Lang: streaming interfaces whose actions the host app still authorizes
-- [rails_tool_views](https://github.com/yorzi/rails_tool_views) — trusted Rails partials and ViewComponents as persistent, interactive tools, leaving auth with the host app
-- [acts_as_favable](https://github.com/yorzi/acts_as_favable) — polymorphic favorites for Active Record models, published in 2010 and refreshed for current Rails
+### Writing
 
-Want to talk? Connect with me on [LinkedIn](https://www.linkedin.com/in/yorzi/) or [X](https://x.com/yorzi)!
+- [Production AI in Rails is mostly background-job engineering](https://www.wangyaodi.com/blog/production-ai-in-rails-is-background-job-engineering)
+- [Learning MCP by fixing it](https://www.wangyaodi.com/blog/learning-mcp-by-fixing-rubyllm)
+- [All posts →](https://www.wangyaodi.com/blog/)
+
+Want to talk? Email [wangyaodi@gmail.com](mailto:wangyaodi@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/yorzi/) or [X](https://x.com/yorzi).
